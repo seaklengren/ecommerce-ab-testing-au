@@ -1,0 +1,11 @@
+test_group,traffic_source,sessions,conversions,conversion_rate,avg_revenue
+Control,Direct,1109,109,9.83,9.73
+Control,Email,906,96,10.6,12.38
+Control,Organic,1434,123,8.58,9.37
+Control,Paid Search,1568,137,8.74,9.32
+Control,Social,983,86,8.75,9.56
+Treatment,Direct,1042,103,9.88,10.24
+Treatment,Email,935,112,11.98,12.44
+Treatment,Organic,1484,167,11.25,11.81
+Treatment,Paid Search,1578,175,11.09,11.73
+Treatment,Social,961,114,11.86,12.52

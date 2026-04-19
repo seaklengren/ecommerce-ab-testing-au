@@ -1,0 +1,17 @@
+test_group,state,sessions,conversions,conversion_rate,avg_revenue
+Control,ACT,185,20,10.81,11.41
+Control,NSW,1853,171,9.23,10.3
+Control,NT,64,6,9.38,9.57
+Control,QLD,1104,95,8.61,8.68
+Control,SA,415,41,9.88,10.96
+Control,TAS,172,16,9.3,10.34
+Control,VIC,1636,148,9.05,9.58
+Control,WA,571,54,9.46,10.59
+Treatment,ACT,168,16,9.52,10.53
+Treatment,NSW,1909,209,10.95,11.69
+Treatment,NT,57,2,3.51,2.18
+Treatment,QLD,1086,135,12.43,12.98
+Treatment,SA,420,51,12.14,11.36
+Treatment,TAS,162,15,9.26,9.22
+Treatment,VIC,1603,190,11.85,12.96
+Treatment,WA,595,53,8.91,8.42

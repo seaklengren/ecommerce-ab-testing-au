@@ -1,0 +1,3 @@
+test_group,sessions,conversions,conversion_rate,avg_revenue,total_revenue,avg_time_on_page,avg_cart_value,conversion_rate_pct
+Control,6000,551,0.09183333333333334,9.91,59442.24,58.2,66.42,9.18
+Treatment,6000,671,0.11183333333333334,11.73,70364.97,46.0,68.3,11.18

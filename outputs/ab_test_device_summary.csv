@@ -1,0 +1,7 @@
+test_group,device_type,sessions,conversions,conversion_rate,avg_revenue
+Control,Desktop,1739,183,10.52,11.49
+Control,Mobile,3656,310,8.48,9.05
+Control,Tablet,605,58,9.59,10.54
+Treatment,Desktop,1693,222,13.11,13.42
+Treatment,Mobile,3673,375,10.21,10.93
+Treatment,Tablet,634,74,11.67,11.81
