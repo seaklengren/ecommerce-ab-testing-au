@@ -8,7 +8,7 @@
 ---
 
 ## 🔗 Project Navigation
-[**📊 Executive Summary**](./docs/business_summary.md) | [**🧪 Full Analysis Notebook**](./notebooks/ab_test_analysis.ipynb) | [**🖥️ Production Script**](./src/ab_test_analysis.py) | [**📈 Visual Report**](./visuals/)
+[**📊 Business Summary: E-commerce A/B Testing Analysis**](./docs/business_summary.md) | [**🧪 Full Analysis Notebook**](./notebooks/ab_test_analysis.ipynb) | [**🖥️ Production Script**](./src/ab_test_analysis.py) | [**📈 Visual Report**](./visuals/)
 
 ---
 
