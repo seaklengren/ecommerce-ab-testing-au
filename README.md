@@ -26,8 +26,7 @@
 
 ---
 
-## 🧠 Business Insights (Why This Matters)
-Hiring managers value the *why* more than the *how*:
+## 🧠 Business Insights 
 
 *   **Mobile-First Strategy:** The Treatment saw an outsized benefit on Mobile devices. This validates the business case for **"Frictionless Mobile UX"** as a primary growth lever.
 *   **Regional Performance:** **Victoria (VIC)** and **Queensland (QLD)** exhibited the highest lift. Recommendation: Pilot further regional-specific promotions in these high-response markets.
